@@ -1,0 +1,11 @@
+.venv/
+.venv-trt/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+data/
+runs/
+output/
+results/
+figures/
+.env
